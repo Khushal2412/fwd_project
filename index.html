@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WikiShorts - Facts on your interests</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="setup-screen" class="screen">
+        <div class="setup-container">
+            <h1>WikiShorts</h1>
+            <p>Enter topics you are interested in (comma separated):</p>
+            <input type="text" id="topic-input" placeholder="e.g. Space, Ancient Rome, Artificial Intelligence">
+            <button id="start-btn">Generate Feed</button>
+            <p id="loading-text" style="display: none;">Fetching facts...</p>
+        </div>
+    </div>
+
+    <div id="feed-screen" class="screen" style="display: none;">
+        <div id="feed-container">
+            </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

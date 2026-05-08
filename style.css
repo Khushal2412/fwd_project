@@ -1,0 +1,144 @@
+/* Reset and Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body,
+html {
+    height: 100%;
+    width: 100%;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    overflow: hidden;
+    /* Prevent body scroll, we will scroll the container */
+}
+
+.screen {
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* Setup Screen Styles */
+.setup-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    padding: 20px;
+    text-align: center;
+    background-color: #1e1e1e;
+}
+
+.setup-container h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+    color: #4da6ff;
+}
+
+.setup-container input {
+    width: 100%;
+    max-width: 400px;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 8px;
+    border: none;
+    font-size: 1rem;
+}
+
+.setup-container button {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    background-color: #4da6ff;
+    color: white;
+    font-size: 1.1rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.setup-container button:hover {
+    background-color: #3388dd;
+}
+
+/* Feed Container Styles - The magic of snap scrolling */
+#feed-container {
+    height: 100vh;
+    width: 100vw;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    /* Forces scrolling to snap to elements */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+#feed-container::-webkit-scrollbar {
+    display: none;
+    /* Chrome, Safari, Opera */
+}
+
+/* Individual Card Styles */
+.card {
+    height: 100vh;
+    width: 100vw;
+    scroll-snap-align: start;
+    /* Snaps to the top of each card */
+    position: relative;
+    background-color: #000;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-image {
+    width: 100%;
+    height: 50%;
+    background-size: cover;
+    background-position: center;
+    background-color: #2c2c2c;
+    /* Fallback color */
+}
+
+.card-content {
+    height: 50%;
+    padding: 25px;
+    background: #1e1e1e;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-title {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #ffffff;
+}
+
+.card-snippet {
+    font-size: 1.1rem;
+    line-height: 1.5;
+    color: #cccccc;
+    flex-grow: 1;
+    overflow: hidden;
+}
+
+.card-footer {
+    margin-top: 15px;
+    font-size: 0.9rem;
+    color: #888;
+}
+
+.card-footer a {
+    color: #4da6ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card-footer a:hover {
+    text-decoration: underline;
+}
